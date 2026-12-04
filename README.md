@@ -103,5 +103,3 @@ Database name: `EmployeeManagementDB`. The full script is in [`database/schema.s
 ## Author
 
 - Name: Sabit Uzzaman
-- Student ID: 25-63865-3
-- Section: P
