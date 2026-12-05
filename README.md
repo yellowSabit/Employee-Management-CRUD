@@ -53,7 +53,7 @@ Database name: `EmployeeManagementDB`. The full script is in [`database/schema.s
 ## How to Run
 
 1. Open **SSMS**, connect to your SQL Server Express instance (`.\SQLEXPRESS`) and run `database/schema.sql`.
-2. Open `EmployeeDetails/EmployeeDetails/App.config` and check the connection string. If your server name is different, change the `Data Source` value:
+2. Open `EmployeeDetails/App.config` and check the connection string. If your server name is different, change the `Data Source` value:
 
    ```xml
    <add name="connString"
@@ -66,7 +66,7 @@ Database name: `EmployeeManagementDB`. The full script is in [`database/schema.s
 
 ## Application Flow
 
-`frmLogin` -> `frmRegister` (optional) -> `frmLogin` -> `frmDashboard` -> `Form1` (employee CRUD) -> Logout
+`frmLogin` -> `FrmRegister` (optional) -> `frmLogin` -> `frmDashboard` -> `Form1` (employee CRUD) -> Logout
 
 ## Screenshots
 
@@ -96,7 +96,7 @@ Database name: `EmployeeManagementDB`. The full script is in [`database/schema.s
     ├── Employee.cs
     ├── Form1.cs
     ├── frmLogin.cs
-    ├── frmRegister.cs
+    ├── FrmRegister.cs
     └── frmDashboard.cs
 ```
 
